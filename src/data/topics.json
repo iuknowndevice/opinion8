@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "topic": "Artificial Intelligence",
+    "tag": "Technology",
+    "spectrum": [
+      {
+        "position": 1,
+        "stance": "Existential Risk",
+        "color": "#dc2626",
+        "videos": [
+          { "url": "", "author": "Dr. Sarah Mills", "handle": "@sarahmills_ai", "likes": "18.2k", "comments": "934" },
+          { "url": "", "author": "Prof. Nick Bostrom", "handle": "@nickbostrom", "likes": "24.1k", "comments": "1.4k" },
+          { "url": "", "author": "Eliezer Yudkowsky", "handle": "@eliezer", "likes": "31.7k", "comments": "2.8k" },
+          { "url": "", "author": "Dr. Timnit Gebru", "handle": "@timnitgebru", "likes": "19.3k", "comments": "1.1k" }
+        ]
+      },
+      {
+        "position": 2,
+        "stance": "Very Concerned",
+        "color": "#ef4444",
+        "videos": [
+          { "url": "", "author": "Kate Crawford", "handle": "@katecrawford", "likes": "12.4k", "comments": "678" },
+          { "url": "", "author": "Dr. Alison Gopnik", "handle": "@alisongopnik", "likes": "8.9k", "comments": "412" },
+          { "url": "", "author": "Tristan Harris", "handle": "@tristanharris", "likes": "22.6k", "comments": "1.3k" },
+          { "url": "", "author": "Dr. Emily Bender", "handle": "@emilybender", "likes": "9.1k", "comments": "503" }
+        ]
+      },
+      {
+        "position": 3,
+        "stance": "Needs Regulation",
+        "color": "#f97316",
+        "videos": [
+          { "url": "", "author": "James Okafor", "handle": "@jamesokafor", "likes": "9.1k", "comments": "512" },
+          { "url": "", "author": "Marietje Schaake", "handle": "@mschaake", "likes": "6.7k", "comments": "334" },
+          { "url": "", "author": "Dr. Joy Buolamwini", "handle": "@joybuolamwini", "likes": "14.2k", "comments": "891" },
+          { "url": "", "author": "Cathy O'Neil", "handle": "@cathyoneil", "likes": "8.3k", "comments": "421" }
+        ]
+      },
+      {
+        "position": 4,
+        "stance": "Cautiously Optimistic",
+        "color": "#eab308",
+        "videos": [
+          { "url": "", "author": "Priya Sharma", "handle": "@priyasharma", "likes": "6.4k", "comments": "289" },
+          { "url": "", "author": "Gary Marcus", "handle": "@garymarkus", "likes": "11.2k", "comments": "634" },
+          { "url": "", "author": "Melanie Mitchell", "handle": "@melaniemitchell", "likes": "7.8k", "comments": "398" },
+          { "url": "", "author": "Yann LeCun", "handle": "@yannlecun", "likes": "28.4k", "comments": "2.1k" }
+        ]
+      },
+      {
+        "position": 5,
+        "stance": "Neutral",
+        "color": "#94a3b8",
+        "videos": [
+          { "url": "", "author": "Tom Reeves", "handle": "@tomreeves", "likes": "5.1k", "comments": "201" },
+          { "url": "", "author": "Dr. Fei-Fei Li", "handle": "@drfeifei", "likes": "19.8k", "comments": "1.1k" },
+          { "url": "", "author": "Ravi Patel", "handle": "@ravipatel", "likes": "4.3k", "comments": "187" },
+          { "url": "", "author": "Dr. Oren Etzioni", "handle": "@orenEtzioni", "likes": "7.2k", "comments": "341" }
+        ]
+      },
+      {
+        "position": 6,
+        "stance": "Mostly Beneficial",
+        "color": "#22c55e",
+        "videos": [
+          { "url": "", "author": "Andrew Ng", "handle": "@andrewyng", "likes": "34.2k", "comments": "2.4k" },
+          { "url": "", "author": "Maya Chen", "handle": "@mayabuilds", "likes": "11.3k", "comments": "601" },
+          { "url": "", "author": "Demis Hassabis", "handle": "@demishassabis", "likes": "22.7k", "comments": "1.8k" },
+          { "url": "", "author": "Dr. Alondra Nelson", "handle": "@alondranelson", "likes": "8.1k", "comments": "412" }
+        ]
+      },
+      {
+        "position": 7,
+        "stance": "Transformative",
+        "color": "#4ade80",
+        "videos": [
+          { "url": "", "author": "Reid Hoffman", "handle": "@reidhoffman", "likes": "18.9k", "comments": "1.2k" },
+          { "url": "", "author": "Mustafa Suleyman", "handle": "@mustafasuleyman", "likes": "14.6k", "comments": "834" },
+          { "url": "", "author": "Sam Altman", "handle": "@sama", "likes": "41.3k", "comments": "3.6k" },
+          { "url": "", "author": "Dario Amodei", "handle": "@darioamodei", "likes": "16.2k", "comments": "921" }
+        ]
+      },
+      {
+        "position": 8,
+        "stance": "Accelerate",
+        "color": "#86efac",
+        "videos": [
+          { "url": "", "author": "Marc Andreessen", "handle": "@pmarca", "likes": "29.4k", "comments": "2.7k" },
+          { "url": "", "author": "Balaji Srinivasan", "handle": "@balajis", "likes": "22.1k", "comments": "1.9k" },
+          { "url": "", "author": "George Hotz", "handle": "@geohotsta", "likes": "18.7k", "comments": "1.4k" },
+          { "url": "", "author": "Andrej Karpathy", "handle": "@karpathy", "likes": "37.8k", "comments": "3.1k" }
+        ]
+      },
+      {
+        "position": 9,
+        "stance": "AGI Will Save Us",
+        "color": "#bbf7d0",
+        "videos": [
+          { "url": "", "author": "Ray Kurzweil", "handle": "@raykurzweil", "likes": "44.2k", "comments": "4.1k" },
+          { "url": "", "author": "Elon Musk", "handle": "@elonmusk", "likes": "89.3k", "comments": "12.4k" },
+          { "url": "", "author": "Ben Goertzel", "handle": "@bengoertzel", "likes": "12.8k", "comments": "934" },
+          { "url": "", "author": "Zoltan Istvan", "handle": "@zoltanistvan", "likes": "9.4k", "comments": "712" }
+        ]
+      }
+    ]
+  }
+]
